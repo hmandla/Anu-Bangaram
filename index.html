@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120816">
+<title>For My Anu Bangaram</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="loader-star">✦</div>
+  <p>A little world made only for you...</p>
+  <button id="enterBtn">Enter, Anu ✨</button>
+</div>
+
+<audio id="song" loop preload="auto">
+  <source src="assets/The_Child_In_Us.mp3" type="audio/mpeg">
+</audio>
+
+<button class="sound" id="soundBtn" aria-label="Toggle music">♫</button>
+<div class="progress"><span id="progressBar"></span></div>
+<div class="petals" id="petals"></div>
+
+<main id="story">
+  <section class="hero chapter" id="beginning">
+    <div class="aurora"></div>
+    <div class="hero-copy reveal">
+      <span class="eyebrow">A story written from the heart</span>
+      <h1>Every beautiful story<br>begins with someone...</h1>
+      <p class="pause-line">Mine began with <em>you.</em></p>
+    </div>
+    <figure class="hero-photo parallax">
+      <img src="assets/66B3DF88-1FFB-4361-94C6-A33C692D9EC5.jpeg" alt="A beautiful portrait of Anu">
+      <figcaption>my favorite beginning</figcaption>
+    </figure>
+    <div class="scroll-cue"><span></span>scroll gently</div>
+  </section>
+
+  <section class="chapter intro">
+    <div class="chapter-number">01</div>
+    <div class="section-title reveal">
+      <span class="eyebrow">Every version of you</span>
+      <h2>You are not just one beautiful moment.</h2>
+      <p>You are a thousand little versions of joy, softness, mischief, grace, and warmth — and somehow, I love every single one.</p>
+    </div>
+  </section>
+
+  <section class="chapter personality sweet">
+    <div class="floating-word">sweet</div>
+    <div class="split">
+      <div class="copy reveal">
+        <span class="eyebrow">The softest you</span>
+        <h2>The kind of smile that makes an ordinary day feel lighter.</h2>
+        <p>I could look at a hundred beautiful things and still notice you first.</p>
+      </div>
+      <div class="photo-stack">
+        <img class="card c1" src="assets/B7C6544D-AC08-4077-A985-E811ED41F5E8.jpeg" alt="">
+        <img class="card c2" src="assets/E559100C-5D1A-48C1-90B7-D5E2585A505E.jpeg" alt="">
+        <img class="card c3" src="assets/FDB40392-7087-42C0-BA4A-0DD8B914097E.jpeg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter personality playful">
+    <div class="floating-word">mischief</div>
+    <div class="split reverse">
+      <div class="copy reveal">
+        <span class="eyebrow">The playful you</span>
+        <h2>The face I can never stay serious around.</h2>
+        <p>Your silly moments are not interruptions to the beautiful ones. They are the beautiful ones.</p>
+      </div>
+      <div class="photo-stack playful-stack">
+        <img class="card c1" src="assets/F4597CAA-B88F-4CA8-B6E6-09B0A10FB4F5.jpeg" alt="">
+        <img class="card c2" src="assets/B059F2E9-67D5-47B0-A083-9EAF407513B5.jpeg" alt="">
+        <img class="card c3" src="assets/6BFD2BCA-672B-471D-A4A0-91975F5B6629.jpeg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter personality creative">
+    <div class="floating-word">create</div>
+    <div class="section-title reveal">
+      <span class="eyebrow">The curious you</span>
+      <h2>You make even clay remember your touch.</h2>
+    </div>
+    <div class="cinema-grid">
+      <figure class="wide reveal"><img src="assets/95783314-DC88-4929-A550-603239ADC6BF.jpeg" alt=""><figcaption>making memories by hand</figcaption></figure>
+      <figure class="tall reveal"><img src="assets/84C1C6F1-7887-4731-80D8-486D3BBC3235.jpeg" alt=""></figure>
+      <figure class="small reveal"><img src="assets/10C0C565-2B2C-4D8F-8D18-E27FF35A4F32.jpeg" alt=""></figure>
+    </div>
+  </section>
+
+  <section class="chapter letters">
+    <div class="chapter-number">02</div>
+    <div class="section-title reveal">
+      <span class="eyebrow">Letters I never sent</span>
+      <h2>Tap the envelopes. Some feelings deserve to unfold slowly.</h2>
+    </div>
+    <div class="envelopes">
+      <button class="envelope" data-letter="You have no idea how many ordinary days became better just because I saw your face."><span>For the days I miss you</span></button>
+      <button class="envelope" data-letter="I love the way you can be elegant, silly, quiet, dramatic, sleepy and strong — sometimes all in the same day."><span>For every version of you</span></button>
+      <button class="envelope" data-letter="You do not need to be smiling, dressed up, or doing anything special. You being you has always been enough for me."><span>For the real you</span></button>
+      <button class="envelope" data-letter="No matter how many memories we make, choosing you will always be my favorite one."><span>For our tomorrow</span></button>
+    </div>
+  </section>
+
+  <section class="chapter elegant">
+    <div class="floating-word">grace</div>
+    <div class="section-title reveal">
+      <span class="eyebrow">The elegant you</span>
+      <h2>If beauty could pause time...</h2>
+      <p>...it would probably look a little like this.</p>
+    </div>
+    <div class="saree-ribbon">
+      <img src="assets/D0260CE8-A17B-494B-A69D-9D8323DC98B3.jpeg" alt="">
+      <img src="assets/D15E30C9-3D30-4E68-A943-93F1FC29D425.jpeg" alt="">
+      <img src="assets/D6075D31-52B7-435D-BC90-49A43F7A4433.jpeg" alt="">
+      <img src="assets/AAD4249B-6DC8-4367-B3DB-6A95F885B86E.jpeg" alt="">
+      <img src="assets/74D515FB-A8B9-4D2B-A943-852896211F55.jpeg" alt="">
+      <img src="assets/5F016829-0044-4FDD-8AF8-819A0C59ECFB.jpeg" alt="">
+      <img src="assets/ED5ACE9D-C779-4C40-90CC-4C5B926C099D.jpeg" alt="">
+      <img src="assets/CBA4B67C-C833-4460-B4C4-4B4CB2270C69.jpeg" alt="">
+      <img src="assets/8A8E953D-CDD4-42A1-A90A-566E1FCD62C6.jpeg" alt="">
+    </div>
+  </section>
+
+  <section class="chapter movies">
+    <div class="chapter-number">03</div>
+    <div class="section-title reveal">
+      <span class="eyebrow">Little moments, still moving</span>
+      <h2>Some memories refuse to stay inside a photograph.</h2>
+      <p>Tap a film to play it. The music will wait for you.</p>
+    </div>
+    <div class="film-grid">
+      <button class="film" data-video="assets/8963d9081ab44150a98244c65902f096.mp4">
+        <span class="play">▶</span><span>Memory I</span>
+      </button>
+      <button class="film" data-video="assets/IMG_7684.mp4">
+        <span class="play">▶</span><span>Memory II</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="chapter sky" id="sky">
+    <canvas id="stars"></canvas>
+    <div class="section-title reveal">
+      <span class="eyebrow">A sky full of you</span>
+      <h2>Tap the glowing stars.</h2>
+      <p>Every star is a small reminder of something I adore.</p>
+    </div>
+    <div class="star-buttons">
+      <button data-memory="Your smile feels like arriving somewhere safe." style="--x:12%;--y:38%">✦</button>
+      <button data-memory="Your funny faces are among my most precious pictures." style="--x:28%;--y:68%">✦</button>
+      <button data-memory="You make simple moments feel worth remembering." style="--x:48%;--y:34%">✦</button>
+      <button data-memory="I love how naturally you make a place feel warmer." style="--x:68%;--y:66%">✦</button>
+      <button data-memory="Out of every beautiful thing, my eyes still choose you." style="--x:84%;--y:40%">✦</button>
+    </div>
+  </section>
+
+  <section class="chapter final">
+    <div class="final-photo reveal">
+      <img src="assets/66B3DF88-1FFB-4361-94C6-A33C692D9EC5.jpeg" alt="">
+      <div class="final-overlay"></div>
+      <div class="final-copy">
+        <span class="eyebrow">One more thing...</span>
+        <h2>Out of all the stories I could have lived,<br>I am happiest that you are in mine.</h2>
+      </div>
+    </div>
+    <div class="dedication reveal">
+      <div class="heart-line">♡</div>
+      <h2>Made for my Anu Bangaram</h2>
+      <p>the sweetest part of my life, my favorite person, and the reason behind so many of my happiest moments.</p>
+      <p>No matter how many memories we make, choosing you will always be my favorite one.</p>
+      <strong>With all my love, Harsha ❤️</strong>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="letterModal">
+  <div class="paper">
+    <button class="close" aria-label="Close">×</button>
+    <div class="paper-mark">A</div>
+    <p id="letterText"></p>
+    <small>— Harsha</small>
+  </div>
+</div>
+
+<div class="modal video-modal" id="videoModal">
+  <button class="close" aria-label="Close">×</button>
+  <video id="memoryVideo" controls playsinline></video>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
